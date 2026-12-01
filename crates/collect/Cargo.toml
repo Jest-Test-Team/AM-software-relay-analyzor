@@ -1,0 +1,18 @@
+[package]
+name = "relay-collect"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[features]
+kaspersky = ["dep:rusqlite"]
+
+[dependencies]
+rusqlite = { workspace = true, optional = true }
+relay-core.workspace = true
+anyhow.workspace = true
+chrono.workspace = true
+tracing.workspace = true
+mdns-sd = "0.22.0"
+dns-lookup = "4.0.2"
+serde_json.workspace = true
